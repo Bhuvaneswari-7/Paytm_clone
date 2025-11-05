@@ -1,0 +1,653 @@
+*{
+    font-family: sans-serif;
+    margin:0%;
+}
+
+.navbar {
+    background-color: white;
+    color: black;
+    padding: 10px 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     position: sticky;
+  top: 0;
+  z-index: 100;
+}
+navbar img {
+  width: 100px;   
+  margin-right: 50px; 
+}
+.navbar a{
+    margin-right: 3%;
+    margin-left: 1%;
+    font-weight:bold;
+} 
+.download{
+    color: #002970;
+}
+
+.btn{
+    background-color: #002970;
+    border-radius: 20px;
+    color:white;
+    font-size: bold;
+    padding:4px 10px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.class1{
+    background-color: #e9edf4;
+    width: 100vw;
+    height: 100vh;
+}
+.body-image{
+    margin-top: 40px;
+}
+
+.top {
+  display: flex;
+  flex-direction: row;
+  margin-top: 3%;
+  justify-content: center;
+}
+
+.left {
+  margin-left: 10%;
+  width: 50vw;
+  height: 25vh;
+  background-color: white;
+  border-radius: 10px;
+  padding: 30px 25px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+
+}
+
+.left h1 {
+  text-align: left;
+  color: #002970;
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.bot {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  flex-wrap: nowrap; 
+  gap: 20px; 
+  overflow-x: auto; 
+}
+
+.bot span {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border-radius: 10px;
+  min-width: 90px; 
+}
+
+.bot span img {
+  width: 55px;
+  height: 55px;
+  transition: transform 0.3s ease;
+}
+
+.bot span small {
+  font-size: 13px;
+  color: #000;
+  font-weight: 500;
+  text-align: center;
+}
+
+
+.bot span:hover {
+   background-color: #ffffff;
+  box-shadow: 2px -2px 30px rgb(216, 214, 214);
+
+}
+.right{
+   margin-left:1%;
+   width:30vw;
+   height: 42vh;
+}
+.image-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+.i1:hover{
+    transform: scale(1.05); 
+}
+.i2:hover{
+    transform: scale(1.05);
+}
+.first-row{
+  display:flex;
+  flex-direction: row;
+  justify-content: space-around;
+  padding: 40px;
+  border-radius: 10px;
+}
+.first-row img{
+  border-radius: 10px;
+}
+.second-row{
+  background-color:#e8f8fd; 
+  height: 60vh;
+  width:100vw;
+}
+.small-images{
+  margin-left: 30%;
+  display: flex;
+  flex-direction: row; 
+  gap:30px;
+}
+.start{
+  padding: 40px;
+  display: flex;
+  justify-content: space-between;
+}
+.middle{
+margin-left: 10%;
+margin-right: 10%;
+  width: 80vw;
+  height: 30vh;
+  background-color: white;
+  border-radius: 20px;
+  padding: 30px 20px;
+  border:1px solid #d3d3d3;
+
+}
+.row1{
+  display:flex;
+  flex-direction: row;
+  gap:50px;
+}
+.row2{
+  margin-top: 20px;
+  display:flex;
+  flex-direction: row;
+  gap:50px;
+}
+.row2 span{
+  padding:10px;
+}
+.row2 h4{
+  margin-top: 12px;
+}
+.row2 button{
+    background: #00baf2;
+    color: white;
+    font-size: 16px;
+    height: 52px;
+    width: 154px;
+    border-radius: 8px;
+    font-weight: 700;
+    border:none;
+}
+.small-text{
+  color:#8da5c4;
+
+}
+.small-rupee{
+  color:#43ae6b;
+  font-weight: bold;
+  display: flex;
+    align-items: center;
+    padding: 5px 0;
+}
+.row2 small{
+  color:#8da5c4;
+  font-weight: 600;
+    line-height: 16px;
+}
+.return{
+    color: #00baf2;
+}
+.row3 small{
+  color:#8da5c4;
+  font-weight: 600;
+    line-height: 16px;
+}
+.row3{
+  display:flex;
+  flex-direction: row;
+  gap:40px;
+  margin-top: 20px;
+}
+
+.row3-second{
+  display:flex;
+  flex-direction: row;
+  gap:40px;
+  font-size: 12px;
+    color: #101010;
+    font-weight: 600;
+    line-height: 16px;
+}
+.row3-second span{
+  border:2px solid #f3f3f3;
+  border-radius:7px;
+  padding:10px
+}
+/* UPI Section */
+.main-multiple{
+  background-color:#f7f9fc;
+  padding: 20px;
+}
+.multiple {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background-color:white;
+  border-radius: 20px;
+  margin: 40px auto;
+  max-width: 1200px;
+  margin-top: 70px;
+  border:5px solid white;
+}
+.multiple-left {
+  flex: 1;
+}
+
+.multiple-left .upi-logo {
+  width: 140px;
+  margin-top: 2px;
+  margin-bottom: 25px;
+}
+
+.multiple-left h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 15px;
+  color: #000;
+}
+
+.multiple-left h1 span {
+  color: #00baf2;
+}
+
+.multiple-left p {
+  font-size: 1.1rem;
+  color: #333;
+  max-width: 550px;
+  margin-bottom: 30px;
+}
+
+.store-links img {
+  width: 150px;
+  margin-right: 15px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.store-links img:hover {
+  transform: scale(1.05);
+}
+
+.multiple-right {
+  flex: 1;
+  text-align: center;
+}
+
+.multiple-right .upi-illustration {
+  width: 90%;
+  max-width: 500px;
+}
+.long-background{
+  background-color: #f7f9fc;
+}
+.long-button{
+  background: linear-gradient(#0085FE, #00C6F0);
+  border-radius: 50px;
+  width: 80vw;
+  height:8vh;
+  margin-left: 10%;
+  padding: 10px 10px;
+}
+.long-content{
+  display: flex;
+  flex-direction: row;
+}
+.long-content h4{
+  margin-left:2%;
+  margin-top: 2%;
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+}
+.long-content img{
+  margin-bottom:40%;
+  margin: top 0.5em;
+} 
+.learn{
+  margin-top:1%;
+  margin-left: 20%;
+  width:100px;
+  height: 20px;
+  border:2px solid white;
+  border-radius: 40px;
+  color: white;
+  padding: 10px 20px;
+}
+.large-boxes{
+      padding: 16px 0;
+    background-color: #f7f9fc;
+}
+.large-background{
+      margin: 0 auto;
+    max-width: 1170px;
+}
+.two-boxes{
+      display: flex;
+    gap: 20px;
+}
+.left-box{
+  margin-top: 5%;
+  border-radius: 20px;
+  background-image: url('https://assetscdn1.paytm.com/images/catalog/view_item/1725638720587.png');
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  padding: 5% ;
+  width: 30vw;
+  height:80vh;
+  gap: 15px;
+}
+
+.left-h4{
+  color:#00baf2;
+  margin: top 0;
+}
+.left-box p{
+      padding: 9px 0;
+    font-size: 18px;
+    color: #000;
+    font-weight: 500;
+    line-height: 140%;
+}
+.apply-button{
+   width:120px;
+  height:30px;
+   line-height: 30px;  
+  font-weight: 600;
+    border: 1px solid;
+    padding: 5px 10px ; 
+    border-radius: 30px;
+     color: #002970;
+     background-color:white; 
+}
+.apply-button:hover{
+   color:  white; 
+    background-color: #002970;
+    transition: background-color .6s 
+ease;
+} 
+.apply-image{
+  display: flex;
+  flex-direction: row;
+}
+.apply-image img{
+  margin-left: 2%;
+}
+.credit_card{
+  margin-top:5%;
+}
+.right-box{
+  margin-top:5%;
+  background-color: #d5f6ff;
+  padding: 5% ;
+    width: 30vw;
+    height:80vh;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.right-h4{
+  color:#00baf2;
+}
+.right-box p{
+      padding: 9px 0;
+    font-size: 18px;
+    color: #000;
+    font-weight: 500;
+    line-height: 140%;
+}
+.get-button{
+   width:120px;
+  height:30px;
+   line-height: 30px;  
+  font-weight: 600;
+    border: 1px solid;
+    color: #002970;
+    padding: 5px 10px ; 
+    border-radius: 30px;
+    border-color: #002970;
+}
+.get-button:hover{
+  color: #fff;
+    background-color: #002970;
+    transition: background-color .6s 
+ease;
+}
+
+.section3 {
+  background: #f7f9fc;
+  padding: 60px 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+  font-family: "Inter", sans-serif;
+}
+
+.content-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+  width:60vw;
+  height: 80vh;
+  background-color: white;
+  padding: 20px 40px;
+  border-radius: 20px;
+  background-image:url(https://assetscdn1.paytm.com/images/catalog/view/1752666927695.png);
+  background-size: cover;
+}
+.left-section {
+  flex: 1;
+}
+.apply-button1{
+   width:120px;
+  height:30px;
+   line-height: 30px;  
+  font-weight: 600;
+    border: 1px solid;
+    padding: 10px 20px ; 
+    border-radius: 30px;
+     color:  white; 
+    background-color: #002970;
+}
+.apply-button1:hover{
+    color: #002970;
+     background-color:white; 
+} 
+
+.paytm-money-logo {
+  width: 150px;
+  margin-bottom: 20px;
+}
+
+.left-section h1 {
+  font-size: 2.5rem;
+  line-height: 1.3;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 20px;
+}
+
+.highlight {
+  color: #00baf2;
+}
+
+.description {
+  color: #333;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.disclaimer {
+  font-size: 0.85rem;
+  color: #666;
+  margin-top: 20px;
+  line-height: 1.5;
+}
+
+.disclaimer a {
+  color: #00baf2;
+  text-decoration: none;
+}
+
+.right-section {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.app-image {
+  width: 140%;
+}
+.section-business {
+  background: #f8fbff;
+  padding: 70px 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+  font-family: "Inter", sans-serif;
+}
+
+.business-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 60px;
+  width:60vw;
+  height: 80vh;
+  background-color: white;
+  padding: 1px 50px;
+  border-radius: 25px;
+}
+
+.business-left {
+  flex: 1;
+}
+
+.business-logo {
+  width: 90px;
+  margin-bottom: 20px;
+}
+
+.business-left h1 {
+  font-size: 2.5rem;
+  line-height: 1.3;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 20px;
+}
+
+.highlight-business {
+  color: #00baf2;
+}
+
+.business-desc {
+  font-size: 1rem;
+  color: #333;
+  line-height: 1.6;
+  margin-bottom: 35px;
+}
+
+.business-btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #002970;
+  color: #fff;
+  font-weight: 600;
+  padding: 12px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.business-btn:hover {
+   color:#002970;
+    background-color: #fff;
+    transition: background-color .6s 
+ease;
+}
+
+.business-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.business-image {
+  width: 120%;
+}
+.footer{
+  height:50vh;
+  margin-top:2%;
+  margin-left: 10%;
+  font-size: 14px;
+  color: #707070;
+  font-weight: 700;
+  gap:15px;
+}
+.line{
+  margin-top:4%;
+  margin-right:7%;
+  border: 1px solid #ccc;
+}
+.footer div {
+  margin-bottom: 15px; 
+}
+.footer-last{
+    font-size: 14px;
+    color: #707070;
+    font-weight: 500;
+    margin-top: 3%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  align-items: center;
+
+}
+
+.footer-last img{
+   margin-left:5px;
+  margin-right:5px; 
+} 
+ .footer-right{
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  color: #707070;
+  font-weight: 500; 
+} 
